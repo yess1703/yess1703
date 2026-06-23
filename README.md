@@ -90,3 +90,4 @@ Python Backend Developer и выпускница направления «Упр
 ## Контакты
 
 GitHub: @yess1703
+Telegram: @itdariaaa
